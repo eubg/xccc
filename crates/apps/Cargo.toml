@@ -1,0 +1,84 @@
+[package]
+name = "larpmac-apps"
+version = "1.0.0"
+edition = "2021"
+description = "LarpMac built-in apps"
+publish = false
+
+[dependencies]
+windows = { version = "0.58", features = ["Win32_Foundation",
+    "Win32_Graphics_Direct2D", "Win32_Graphics_Direct2D_Common", "Win32_Graphics_DirectWrite", "Win32_Graphics_Dwm", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common", "Win32_Graphics_Gdi", "Win32_Graphics_Imaging",  "Win32_Networking_WinHttp", "Win32_System_Com",  "Win32_System_DataExchange", "Win32_System_Diagnostics_Debug", "Win32_System_Diagnostics_ToolHelp", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_Ole", "Win32_System_Power", "Win32_System_ProcessStatus", "Win32_System_Registry", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_System_Time", "Win32_UI_Accessibility",  "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
+larpmac-comum = { path = "../comum" }
+serde_json = "1"
+
+[[bin]]
+name = "LarpMacCalculator"
+path = "src/bin/calculadora.rs"
+
+[[bin]]
+name = "LarpMacNotes"
+path = "src/bin/notas.rs"
+
+[[bin]]
+name = "LarpMacTerminal"
+path = "src/bin/terminal.rs"
+
+[[bin]]
+name = "LarpMacActivityMonitor"
+path = "src/bin/monitor.rs"
+
+[[bin]]
+name = "LarpMacClock"
+path = "src/bin/relogio.rs"
+
+[[bin]]
+name = "LarpMacCalendar"
+path = "src/bin/calendario.rs"
+
+[[bin]]
+name = "LarpMacWeather"
+path = "src/bin/clima.rs"
+
+[[bin]]
+name = "LarpMacPhotos"
+path = "src/bin/fotos.rs"
+
+[[bin]]
+name = "LarpMacPreview"
+path = "src/bin/preview.rs"
+
+[[bin]]
+name = "LarpMacTextEdit"
+path = "src/bin/textedit.rs"
+
+[[bin]]
+name = "LarpMacMusic"
+path = "src/bin/musica.rs"
+
+[[bin]]
+name = "LarpMacReminders"
+path = "src/bin/lembretes.rs"
+
+[[bin]]
+name = "LarpMacContacts"
+path = "src/bin/contatos.rs"
+
+[[bin]]
+name = "LarpMacAppStore"
+path = "src/bin/appstore.rs"
+
+[[bin]]
+name = "LarpMacForceQuit"
+path = "src/bin/forcar.rs"
+
+[[bin]]
+name = "LarpMacScreenshot"
+path = "src/bin/captura.rs"
+
+[[bin]]
+name = "LarpMacMaps"
+path = "src/bin/mapas.rs"
+
+[[bin]]
+name = "LarpMacSafari"
+path = "src/bin/safari.rs"

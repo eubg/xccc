@@ -1,0 +1,11 @@
+Instalador LarpMac (per-user, sem admin)
+========================================
+
+Formas de instalar:
+1. Rode LarpMacSetup.exe (instalação completa com assistente).
+2. Ou use os scripts .ps1 desta pasta no PowerShell.
+
+Arquivos:
+- instalar.ps1   copia os binários para %LOCALAPPDATA%\Programs\LarpMac,
+                 cria atalhos no Menu Iniciar e registra o modo em modo.txt.
+- desinstalar.ps1 remove atalhos, restaura o Windows (registro) e apaga a pasta.
